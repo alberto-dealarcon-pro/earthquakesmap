@@ -1,8 +1,20 @@
 {
-  "updated": "2026-11-28T17:07:42.261726+00:00",
+  "updated": "2026-11-28T22:45:09.187705+00:00",
   "source": "IGN – últimos terremotos",
-  "count": 161,
+  "count": 162,
   "earthquakes": [
+    {
+      "event_id": "es2026xigwk",
+      "date": "28/11/2026 18:10:18",
+      "lat": 36.8888,
+      "lon": -5.734,
+      "depth": 0.0,
+      "magnitude": 2.2,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "E ESPERA.CA",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026xigwk"
+    },
     {
       "event_id": "es2026xidrd",
       "date": "28/11/2026 16:33:14",
@@ -71,7 +83,7 @@
       "depth": 0.0,
       "magnitude": 3.8,
       "mag_type": "mbLg",
-      "intensity": "IV",
+      "intensity": "III-IV",
       "location": "SE SALAR.GR",
       "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026xhuej"
     },
