@@ -1,8 +1,44 @@
 {
-  "updated": "2026-12-04T08:58:08.534673+00:00",
+  "updated": "2026-12-04T17:50:18.488975+00:00",
   "source": "IGN – últimos terremotos",
-  "count": 177,
+  "count": 180,
   "earthquakes": [
+    {
+      "event_id": "es2026xsyrk",
+      "date": "04/12/2026 14:29:55",
+      "lat": 37.7976,
+      "lon": -2.5003,
+      "depth": 0.0,
+      "magnitude": 2.1,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "SE HUÉSCAR.GR",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026xsyrk"
+    },
+    {
+      "event_id": "es2026xsraz",
+      "date": "04/12/2026 10:38:38",
+      "lat": 28.8441,
+      "lon": -17.8006,
+      "depth": 0.0,
+      "magnitude": 2.0,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "N BARLOVENTO.ILP",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026xsraz"
+    },
+    {
+      "event_id": "es2026xsoyj",
+      "date": "04/12/2026 09:34:57",
+      "lat": 35.3121,
+      "lon": -2.0949,
+      "depth": 27.0,
+      "magnitude": 2.5,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "ALBORÁN SUR",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026xsoyj"
+    },
     {
       "event_id": "es2026xsmkm",
       "date": "04/12/2026 08:18:09",
