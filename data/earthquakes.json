@@ -1,8 +1,20 @@
 {
-  "updated": "2026-12-05T00:14:58.066056+00:00",
+  "updated": "2026-12-05T07:58:33.742334+00:00",
   "source": "IGN – últimos terremotos",
-  "count": 168,
+  "count": 169,
   "earthquakes": [
+    {
+      "event_id": "es2026xtxjf",
+      "date": "05/12/2026 02:58:04",
+      "lat": 36.9424,
+      "lon": -8.5937,
+      "depth": 25.0,
+      "magnitude": 1.7,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "GOLFO DE CÁDIZ",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026xtxjf"
+    },
     {
       "event_id": "es2026xtiof",
       "date": "04/12/2026 19:29:11",
