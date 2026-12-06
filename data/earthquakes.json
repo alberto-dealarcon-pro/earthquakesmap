@@ -1,8 +1,32 @@
 {
-  "updated": "2026-12-05T23:03:07.318932+00:00",
+  "updated": "2026-12-06T03:52:41.495428+00:00",
   "source": "IGN – últimos terremotos",
-  "count": 157,
+  "count": 159,
   "earthquakes": [
+    {
+      "event_id": "es2026xvsve",
+      "date": "06/12/2026 02:56:23",
+      "lat": 35.4108,
+      "lon": -4.101,
+      "depth": 0.0,
+      "magnitude": 2.2,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "ALBORÁN OESTE",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026xvsve"
+    },
+    {
+      "event_id": "es2026xvpao",
+      "date": "06/12/2026 01:01:29",
+      "lat": 36.6707,
+      "lon": -2.9618,
+      "depth": 7.0,
+      "magnitude": 1.5,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "SW BALANEGRA.AL",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026xvpao"
+    },
     {
       "event_id": "es2026xvdqi",
       "date": "05/12/2026 19:16:10",
