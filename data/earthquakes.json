@@ -1,8 +1,56 @@
 {
-  "updated": "2026-12-07T02:23:36.542418+00:00",
+  "updated": "2026-12-07T11:52:05.963240+00:00",
   "source": "IGN – últimos terremotos",
-  "count": 155,
+  "count": 159,
   "earthquakes": [
+    {
+      "event_id": "es2026xxqrn",
+      "date": "07/12/2026 04:07:33",
+      "lat": 30.5406,
+      "lon": -15.2175,
+      "depth": 15.0,
+      "magnitude": 3.0,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "CANARY ISLANDS, SPAIN REG",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026xxqrn"
+    },
+    {
+      "event_id": "es2026xxqmg",
+      "date": "07/12/2026 04:01:23",
+      "lat": 33.9698,
+      "lon": -5.0767,
+      "depth": 22.0,
+      "magnitude": 2.9,
+      "mag_type": "M(mb)",
+      "intensity": "",
+      "location": "E OUED NJA.MAC",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026xxqmg"
+    },
+    {
+      "event_id": "es2026xxqlx",
+      "date": "07/12/2026 04:01:01",
+      "lat": 36.2673,
+      "lon": -3.9551,
+      "depth": 33.0,
+      "magnitude": 1.7,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "ALBORÁN NORTE",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026xxqlx"
+    },
+    {
+      "event_id": "es2026xxqev",
+      "date": "07/12/2026 03:52:43",
+      "lat": 36.3623,
+      "lon": -3.62,
+      "depth": 34.0,
+      "magnitude": 1.5,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "ALBORÁN NORTE",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026xxqev"
+    },
     {
       "event_id": "es2026xxman",
       "date": "07/12/2026 01:46:29",
