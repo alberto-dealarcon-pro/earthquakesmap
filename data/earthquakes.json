@@ -1,8 +1,56 @@
 {
-  "updated": "2026-12-11T03:49:05.047134+00:00",
+  "updated": "2026-12-11T20:12:32.438351+00:00",
   "source": "IGN – últimos terremotos",
-  "count": 125,
+  "count": 129,
   "earthquakes": [
+    {
+      "event_id": "es2026ygchz",
+      "date": "11/12/2026 19:04:02",
+      "lat": 28.5484,
+      "lon": -17.8519,
+      "depth": 13.0,
+      "magnitude": 1.7,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "N FUENCALIENTE DE LA PALMA.ILP",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026ygchz"
+    },
+    {
+      "event_id": "es2026yfdgn",
+      "date": "11/12/2026 06:24:40",
+      "lat": 43.0138,
+      "lon": 0.1701,
+      "depth": 5.0,
+      "magnitude": 1.6,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "S BAGNERES DE BIGORRE.FRA",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026yfdgn"
+    },
+    {
+      "event_id": "es2026yezih",
+      "date": "11/12/2026 04:25:29",
+      "lat": 43.0614,
+      "lon": -0.6421,
+      "depth": 2.0,
+      "magnitude": 2.6,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "SW OLORON STE MARIE.FRA",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026yezih"
+    },
+    {
+      "event_id": "es2026yeysy",
+      "date": "11/12/2026 04:07:36",
+      "lat": 36.0525,
+      "lon": -7.9993,
+      "depth": 38.0,
+      "magnitude": 3.2,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "GOLFO DE CÁDIZ",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026yeysy"
+    },
     {
       "event_id": "es2026yewej",
       "date": "11/12/2026 02:49:59",
@@ -227,7 +275,7 @@
       "depth": 5.0,
       "magnitude": 1.6,
       "mag_type": "mbLg",
-      "intensity": "",
+      "intensity": "II",
       "location": "E GÓJAR.GR",
       "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026ycaul"
     },
