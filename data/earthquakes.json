@@ -1,8 +1,80 @@
 {
-  "updated": "2026-12-13T02:15:00.598621+00:00",
+  "updated": "2026-12-13T16:08:29.555144+00:00",
   "source": "IGN – últimos terremotos",
-  "count": 116,
+  "count": 122,
   "earthquakes": [
+    {
+      "event_id": "es2026yjkrb",
+      "date": "13/12/2026 14:41:03",
+      "lat": 37.3366,
+      "lon": -7.3717,
+      "depth": 22.0,
+      "magnitude": 2.3,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "NW VILLABLANCA.H",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026yjkrb"
+    },
+    {
+      "event_id": "es2026yjhef",
+      "date": "13/12/2026 12:55:08",
+      "lat": 35.6921,
+      "lon": -4.5625,
+      "depth": 8.0,
+      "magnitude": 2.0,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "ALBORÁN OESTE",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026yjhef"
+    },
+    {
+      "event_id": "es2026yjgfb",
+      "date": "13/12/2026 12:25:49",
+      "lat": 42.5632,
+      "lon": 2.3114,
+      "depth": 0.0,
+      "magnitude": 1.5,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "SW PRADES.FRA",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026yjgfb"
+    },
+    {
+      "event_id": "es2026yjgdu",
+      "date": "13/12/2026 12:24:22",
+      "lat": 41.9476,
+      "lon": -7.9026,
+      "depth": 13.0,
+      "magnitude": 1.6,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "W CALVOS DE RANDÍN.OU",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026yjgdu"
+    },
+    {
+      "event_id": "es2026yiweu",
+      "date": "13/12/2026 07:22:14",
+      "lat": 36.7176,
+      "lon": -10.9857,
+      "depth": 0.0,
+      "magnitude": 2.4,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "SW CABO DE SAN VICENTE",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026yiweu"
+    },
+    {
+      "event_id": "es2026yiquv",
+      "date": "13/12/2026 04:40:25",
+      "lat": 37.1375,
+      "lon": -3.6668,
+      "depth": 3.0,
+      "magnitude": 1.5,
+      "mag_type": "mbLg",
+      "intensity": "II-III",
+      "location": "NE LAS GABIAS.GR",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026yiquv"
+    },
     {
       "event_id": "es2026yhzod",
       "date": "12/12/2026 19:56:10",
