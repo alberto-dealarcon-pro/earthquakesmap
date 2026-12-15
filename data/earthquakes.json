@@ -1,8 +1,32 @@
 {
-  "updated": "2026-12-15T02:24:48.180632+00:00",
+  "updated": "2026-12-15T21:58:06.598453+00:00",
   "source": "IGN – últimos terremotos",
-  "count": 109,
+  "count": 114,
   "earthquakes": [
+    {
+      "event_id": "es2026ymuzb",
+      "date": "15/12/2026 11:17:26",
+      "lat": 36.7721,
+      "lon": -11.4142,
+      "depth": 0.0,
+      "magnitude": 3.0,
+      "mag_type": "M(mb)",
+      "intensity": "",
+      "location": "SW CABO DE SAN VICENTE",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026ymuzb"
+    },
+    {
+      "event_id": "es2026ymkzp",
+      "date": "15/12/2026 06:14:58",
+      "lat": 35.8837,
+      "lon": -8.5516,
+      "depth": 20.0,
+      "magnitude": 2.1,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "GOLFO DE CÁDIZ",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026ymkzp"
+    },
     {
       "event_id": "es2026yltyk",
       "date": "14/12/2026 21:38:27",
@@ -28,16 +52,16 @@
       "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026ylpzy"
     },
     {
-      "event_id": "es2026ykxjw",
-      "date": "14/12/2026 10:14:39",
-      "lat": 37.3628,
-      "lon": -3.2894,
-      "depth": 12.0,
-      "magnitude": 1.5,
+      "event_id": "es2026ylfue",
+      "date": "14/12/2026 14:29:08",
+      "lat": 42.022,
+      "lon": -7.572,
+      "depth": 0.0,
+      "magnitude": 1.6,
       "mag_type": "mbLg",
       "intensity": "",
-      "location": "NE DARRO.GR",
-      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026ykxjw"
+      "location": "E TRASMIRAS.OU",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026ylfue"
     },
     {
       "event_id": "es2026ykqor",
@@ -386,6 +410,42 @@
       "intensity": "",
       "location": "N FUENCALIENTE DE LA PALMA.ILP",
       "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026ygchz"
+    },
+    {
+      "event_id": "es2026ygbqa",
+      "date": "11/12/2026 18:43:06",
+      "lat": 37.0896,
+      "lon": -2.3827,
+      "depth": 0.0,
+      "magnitude": 1.6,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "N TABERNAS.AL",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026ygbqa"
+    },
+    {
+      "event_id": "es2026ygbop",
+      "date": "11/12/2026 18:41:25",
+      "lat": 37.0789,
+      "lon": -2.3876,
+      "depth": 0.0,
+      "magnitude": 2.0,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "N TABERNAS.AL",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026ygbop"
+    },
+    {
+      "event_id": "es2026yfljh",
+      "date": "11/12/2026 10:30:20",
+      "lat": 39.8729,
+      "lon": -1.564,
+      "depth": 0.0,
+      "magnitude": 1.9,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "SE SAN MARTÍN DE BONICHES.CU",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026yfljh"
     },
     {
       "event_id": "es2026yfjag",
