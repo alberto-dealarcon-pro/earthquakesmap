@@ -1,8 +1,56 @@
 {
-  "updated": "2026-12-14T06:24:03.643327+00:00",
+  "updated": "2026-12-15T02:24:48.180632+00:00",
   "source": "IGN – últimos terremotos",
-  "count": 117,
+  "count": 109,
   "earthquakes": [
+    {
+      "event_id": "es2026yltyk",
+      "date": "14/12/2026 21:38:27",
+      "lat": 42.8586,
+      "lon": 0.6433,
+      "depth": 11.0,
+      "magnitude": 1.6,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "NE BAGNERES DE LUCHON.FRA",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026yltyk"
+    },
+    {
+      "event_id": "es2026ylpzy",
+      "date": "14/12/2026 19:38:54",
+      "lat": 36.569,
+      "lon": -2.8668,
+      "depth": 0.0,
+      "magnitude": 1.5,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "ALBORÁN NORTE",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026ylpzy"
+    },
+    {
+      "event_id": "es2026ykxjw",
+      "date": "14/12/2026 10:14:39",
+      "lat": 37.3628,
+      "lon": -3.2894,
+      "depth": 12.0,
+      "magnitude": 1.5,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "NE DARRO.GR",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026ykxjw"
+    },
+    {
+      "event_id": "es2026ykqor",
+      "date": "14/12/2026 06:48:07",
+      "lat": 41.899,
+      "lon": -7.1775,
+      "depth": 9.0,
+      "magnitude": 1.7,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "NW VINHAIS.POR",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026ykqor"
+    },
     {
       "event_id": "es2026ykclc",
       "date": "13/12/2026 23:39:35",
@@ -107,7 +155,7 @@
       "depth": 3.0,
       "magnitude": 1.5,
       "mag_type": "mbLg",
-      "intensity": "II-III",
+      "intensity": "II",
       "location": "NE LAS GABIAS.GR",
       "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026yiquv"
     },
@@ -126,10 +174,10 @@
     {
       "event_id": "es2026yhxqv",
       "date": "12/12/2026 18:58:44",
-      "lat": 28.1237,
-      "lon": -16.1505,
-      "depth": 19.0,
-      "magnitude": 2.1,
+      "lat": 28.1353,
+      "lon": -16.1477,
+      "depth": 22.0,
+      "magnitude": 1.9,
       "mag_type": "mbLg",
       "intensity": "",
       "location": "ATLÁNTICO-CANARIAS",
@@ -155,7 +203,7 @@
       "depth": 3.0,
       "magnitude": 1.5,
       "mag_type": "mbLg",
-      "intensity": "",
+      "intensity": "I-II",
       "location": "NE CHURRIANA DE LA VEGA.GR",
       "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026yhpbp"
     },
@@ -340,6 +388,18 @@
       "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026ygchz"
     },
     {
+      "event_id": "es2026yfjag",
+      "date": "11/12/2026 09:19:09",
+      "lat": 38.1172,
+      "lon": -0.5913,
+      "depth": 0.0,
+      "magnitude": 1.7,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "NE GUARDAMAR DEL SEGURA.A",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026yfjag"
+    },
+    {
       "event_id": "es2026yfdgn",
       "date": "11/12/2026 06:24:40",
       "lat": 43.0138,
@@ -458,6 +518,18 @@
       "intensity": "",
       "location": "E SALAR.GR",
       "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026yduxb"
+    },
+    {
+      "event_id": "es2026ydtrm",
+      "date": "10/12/2026 12:26:20",
+      "lat": 41.8443,
+      "lon": 2.6371,
+      "depth": 0.0,
+      "magnitude": 1.7,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "SW SANTA COLOMA DE FARNERS.GI",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026ydtrm"
     },
     {
       "event_id": "es2026ydsvm",
@@ -1238,174 +1310,6 @@
       "intensity": "",
       "location": "W FRONTERA.IHI",
       "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026xtscp"
-    },
-    {
-      "event_id": "es2026xtiof",
-      "date": "04/12/2026 19:29:11",
-      "lat": 39.884,
-      "lon": -1.5906,
-      "depth": 1.0,
-      "magnitude": 1.9,
-      "mag_type": "mbLg",
-      "intensity": "",
-      "location": "W SAN MARTÍN DE BONICHES.CU",
-      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026xtiof"
-    },
-    {
-      "event_id": "es2026xtijh",
-      "date": "04/12/2026 19:23:28",
-      "lat": 39.8982,
-      "lon": -1.6136,
-      "depth": 0.0,
-      "magnitude": 2.3,
-      "mag_type": "mbLg",
-      "intensity": "",
-      "location": "NE VILLAR DEL HUMO.CU",
-      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026xtijh"
-    },
-    {
-      "event_id": "es2026xtadp",
-      "date": "04/12/2026 15:14:27",
-      "lat": 41.2694,
-      "lon": -1.9243,
-      "depth": 0.0,
-      "magnitude": 1.7,
-      "mag_type": "mbLg",
-      "intensity": "",
-      "location": "SW ALHAMA DE ARAGÓN.Z",
-      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026xtadp"
-    },
-    {
-      "event_id": "es2026xsyrk",
-      "date": "04/12/2026 14:29:55",
-      "lat": 37.7976,
-      "lon": -2.5003,
-      "depth": 0.0,
-      "magnitude": 2.1,
-      "mag_type": "mbLg",
-      "intensity": "I-II",
-      "location": "SE HUÉSCAR.GR",
-      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026xsyrk"
-    },
-    {
-      "event_id": "es2026xswpc",
-      "date": "04/12/2026 13:26:36",
-      "lat": 39.1084,
-      "lon": -9.2027,
-      "depth": 0.0,
-      "magnitude": 2.2,
-      "mag_type": "mbLg",
-      "intensity": "",
-      "location": "NE TORRES VEDRAS.POR",
-      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026xswpc"
-    },
-    {
-      "event_id": "es2026xsoyj",
-      "date": "04/12/2026 09:34:57",
-      "lat": 35.3121,
-      "lon": -2.0949,
-      "depth": 27.0,
-      "magnitude": 2.5,
-      "mag_type": "mbLg",
-      "intensity": "",
-      "location": "ALBORÁN SUR",
-      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026xsoyj"
-    },
-    {
-      "event_id": "es2026xsmkm",
-      "date": "04/12/2026 08:18:09",
-      "lat": 37.0223,
-      "lon": -13.4938,
-      "depth": 5.0,
-      "magnitude": 3.6,
-      "mag_type": "M(mb)",
-      "intensity": "",
-      "location": "AZORES-CABO DE SAN VICENTE",
-      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026xsmkm"
-    },
-    {
-      "event_id": "es2026xskze",
-      "date": "04/12/2026 07:34:39",
-      "lat": 36.6973,
-      "lon": -3.4218,
-      "depth": 16.0,
-      "magnitude": 1.2,
-      "mag_type": "mbLg",
-      "intensity": "I-II",
-      "location": "SW GUALCHOS.GR",
-      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026xskze"
-    },
-    {
-      "event_id": "es2026xshud",
-      "date": "04/12/2026 05:57:51",
-      "lat": 37.1907,
-      "lon": -3.6622,
-      "depth": 7.0,
-      "magnitude": 1.9,
-      "mag_type": "mbLg",
-      "intensity": "II",
-      "location": "N VEGAS DEL GENIL.GR",
-      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026xshud"
-    },
-    {
-      "event_id": "es2026xshiz",
-      "date": "04/12/2026 05:44:50",
-      "lat": 37.1919,
-      "lon": -3.6516,
-      "depth": 9.0,
-      "magnitude": 1.5,
-      "mag_type": "mbLg",
-      "intensity": "",
-      "location": "SW MARACENA.GR",
-      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026xshiz"
-    },
-    {
-      "event_id": "es2026xsewz",
-      "date": "04/12/2026 04:30:17",
-      "lat": 38.7834,
-      "lon": -8.9402,
-      "depth": 4.0,
-      "magnitude": 1.6,
-      "mag_type": "mbLg",
-      "intensity": "",
-      "location": "NE ALCOCHETE.POR",
-      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026xsewz"
-    },
-    {
-      "event_id": "es2026xseka",
-      "date": "04/12/2026 04:15:09",
-      "lat": 42.3385,
-      "lon": 2.0202,
-      "depth": 5.0,
-      "magnitude": 1.5,
-      "mag_type": "mbLg",
-      "intensity": "",
-      "location": "N TOSES.GI",
-      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026xseka"
-    },
-    {
-      "event_id": "es2026xsduz",
-      "date": "04/12/2026 03:57:35",
-      "lat": 42.9501,
-      "lon": 0.1823,
-      "depth": 0.0,
-      "magnitude": 1.7,
-      "mag_type": "mbLg",
-      "intensity": "",
-      "location": "NW LA MONGIE.FRA",
-      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026xsduz"
-    },
-    {
-      "event_id": "es2026xrwdx",
-      "date": "04/12/2026 00:05:34",
-      "lat": 36.2131,
-      "lon": -9.7342,
-      "depth": 16.0,
-      "magnitude": 1.9,
-      "mag_type": "mbLg",
-      "intensity": "",
-      "location": "SW CABO DE SAN VICENTE",
-      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026xrwdx"
     }
   ]
 }
