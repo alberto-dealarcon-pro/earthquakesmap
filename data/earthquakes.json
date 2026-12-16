@@ -1,8 +1,80 @@
 {
-  "updated": "2026-12-15T21:58:06.598453+00:00",
+  "updated": "2026-12-16T09:44:14.799565+00:00",
   "source": "IGN – últimos terremotos",
-  "count": 114,
+  "count": 116,
   "earthquakes": [
+    {
+      "event_id": "es2026yohvx",
+      "date": "16/12/2026 06:55:42",
+      "lat": 37.3429,
+      "lon": -8.5581,
+      "depth": 15.0,
+      "magnitude": 1.6,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "N MONCHIQUE.POR",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026yohvx"
+    },
+    {
+      "event_id": "es2026yocim",
+      "date": "16/12/2026 04:08:30",
+      "lat": 28.073,
+      "lon": -16.1678,
+      "depth": 0.0,
+      "magnitude": 1.6,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "ATLÁNTICO-CANARIAS",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026yocim"
+    },
+    {
+      "event_id": "es2026ynyfx",
+      "date": "16/12/2026 02:04:17",
+      "lat": 40.0511,
+      "lon": -7.5394,
+      "depth": 0.0,
+      "magnitude": 2.0,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "SW FUNDAO.POR",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026ynyfx"
+    },
+    {
+      "event_id": "es2026ynsxf",
+      "date": "15/12/2026 23:22:37",
+      "lat": 39.1603,
+      "lon": -9.0637,
+      "depth": 0.0,
+      "magnitude": 2.8,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "SW CERCAL.POR",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026ynsxf"
+    },
+    {
+      "event_id": "es2026ynrwi",
+      "date": "15/12/2026 22:51:17",
+      "lat": 36.5612,
+      "lon": -2.8643,
+      "depth": 0.0,
+      "magnitude": 1.6,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "ALBORÁN NORTE",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026ynrwi"
+    },
+    {
+      "event_id": "es2026ynqms",
+      "date": "15/12/2026 22:09:47",
+      "lat": 36.66,
+      "lon": -8.3277,
+      "depth": 17.0,
+      "magnitude": 2.8,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "GOLFO DE CÁDIZ",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026ynqms"
+    },
     {
       "event_id": "es2026ymuzb",
       "date": "15/12/2026 11:17:26",
@@ -1322,54 +1394,6 @@
       "intensity": "",
       "location": "SW BALANEGRA.AL",
       "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026xvpao"
-    },
-    {
-      "event_id": "es2026xvdqi",
-      "date": "05/12/2026 19:16:10",
-      "lat": 36.4637,
-      "lon": -3.7563,
-      "depth": 28.0,
-      "magnitude": 1.5,
-      "mag_type": "mbLg",
-      "intensity": "",
-      "location": "ALBORÁN NORTE",
-      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026xvdqi"
-    },
-    {
-      "event_id": "es2026xvbmq",
-      "date": "05/12/2026 18:11:17",
-      "lat": 28.0315,
-      "lon": -16.1574,
-      "depth": 11.0,
-      "magnitude": 2.4,
-      "mag_type": "mbLg",
-      "intensity": "",
-      "location": "ATLÁNTICO-CANARIAS",
-      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026xvbmq"
-    },
-    {
-      "event_id": "es2026xtxjf",
-      "date": "05/12/2026 02:58:04",
-      "lat": 36.9424,
-      "lon": -8.5937,
-      "depth": 25.0,
-      "magnitude": 1.7,
-      "mag_type": "mbLg",
-      "intensity": "",
-      "location": "GOLFO DE CÁDIZ",
-      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026xtxjf"
-    },
-    {
-      "event_id": "es2026xtscp",
-      "date": "05/12/2026 00:18:47",
-      "lat": 27.7776,
-      "lon": -18.1485,
-      "depth": 9.0,
-      "magnitude": 1.6,
-      "mag_type": "mbLg",
-      "intensity": "",
-      "location": "W FRONTERA.IHI",
-      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026xtscp"
     }
   ]
 }
