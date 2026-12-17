@@ -1,8 +1,44 @@
 {
-  "updated": "2026-12-17T14:20:26.245542+00:00",
+  "updated": "2026-12-17T19:08:57.071834+00:00",
   "source": "IGN – últimos terremotos",
-  "count": 123,
+  "count": 126,
   "earthquakes": [
+    {
+      "event_id": "es2026yrado",
+      "date": "17/12/2026 18:26:08",
+      "lat": 28.2069,
+      "lon": -15.7686,
+      "depth": 11.0,
+      "magnitude": 2.0,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "NW GÁLDAR.IGC",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026yrado"
+    },
+    {
+      "event_id": "es2026yqxje",
+      "date": "17/12/2026 17:01:46",
+      "lat": 36.9831,
+      "lon": -2.1771,
+      "depth": 0.0,
+      "magnitude": 1.9,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "NE NÍJAR.AL",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026yqxje"
+    },
+    {
+      "event_id": "es2026yqvbf",
+      "date": "17/12/2026 15:51:52",
+      "lat": 27.9184,
+      "lon": -18.1,
+      "depth": 0.0,
+      "magnitude": 2.7,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "NW FRONTERA.IHI",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026yqvbf"
+    },
     {
       "event_id": "es2026yqqyj",
       "date": "17/12/2026 13:47:20",
