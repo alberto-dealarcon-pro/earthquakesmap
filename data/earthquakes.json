@@ -1,8 +1,32 @@
 {
-  "updated": "2026-12-18T07:22:44.744699+00:00",
+  "updated": "2026-12-18T14:11:04.929489+00:00",
   "source": "IGN – últimos terremotos",
-  "count": 118,
+  "count": 117,
   "earthquakes": [
+    {
+      "event_id": "es2026ysltz",
+      "date": "18/12/2026 13:26:38",
+      "lat": 38.4265,
+      "lon": -9.4349,
+      "depth": 21.0,
+      "magnitude": 3.1,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "ATLÁNTICO-PORTUGAL",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026ysltz"
+    },
+    {
+      "event_id": "es2026ysebj",
+      "date": "18/12/2026 09:32:47",
+      "lat": 28.1427,
+      "lon": -16.1979,
+      "depth": 10.0,
+      "magnitude": 2.0,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "ATLÁNTICO-CANARIAS",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026ysebj"
+    },
     {
       "event_id": "es2026yrwrh",
       "date": "18/12/2026 05:48:55",
@@ -88,18 +112,6 @@
       "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026yrado"
     },
     {
-      "event_id": "es2026yqxje",
-      "date": "17/12/2026 17:01:46",
-      "lat": 36.9831,
-      "lon": -2.1771,
-      "depth": 0.0,
-      "magnitude": 1.9,
-      "mag_type": "mbLg",
-      "intensity": "",
-      "location": "NE NÍJAR.AL",
-      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026yqxje"
-    },
-    {
       "event_id": "es2026yqvbf",
       "date": "17/12/2026 15:51:52",
       "lat": 27.9184,
@@ -158,18 +170,6 @@
       "intensity": "",
       "location": "ATLÁNTICO-PORTUGAL",
       "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026yqnzc"
-    },
-    {
-      "event_id": "es2026yqkvu",
-      "date": "17/12/2026 10:42:29",
-      "lat": 43.5973,
-      "lon": -5.5987,
-      "depth": 19.0,
-      "magnitude": 2.0,
-      "mag_type": "mbLg",
-      "intensity": "",
-      "location": "NE GIJÓN.O",
-      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026yqkvu"
     },
     {
       "event_id": "es2026yqjpy",
@@ -338,18 +338,6 @@
       "intensity": "",
       "location": "NE URRÁCAL.AL",
       "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026yowqo"
-    },
-    {
-      "event_id": "es2026yowgp",
-      "date": "16/12/2026 14:12:28",
-      "lat": 38.1709,
-      "lon": -0.912,
-      "depth": 0.0,
-      "magnitude": 1.6,
-      "mag_type": "mbLg",
-      "intensity": "",
-      "location": "NW GRANJA DE ROCAMORA.A",
-      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026yowgp"
     },
     {
       "event_id": "es2026yohvx",
