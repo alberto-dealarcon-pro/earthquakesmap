@@ -1,8 +1,44 @@
 {
-  "updated": "2026-12-18T14:11:04.929489+00:00",
+  "updated": "2026-12-18T18:55:00.017048+00:00",
   "source": "IGN – últimos terremotos",
-  "count": 117,
+  "count": 120,
   "earthquakes": [
+    {
+      "event_id": "es2026ysvzg",
+      "date": "18/12/2026 18:35:51",
+      "lat": 36.4015,
+      "lon": -7.9399,
+      "depth": 10.0,
+      "magnitude": 3.2,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "GOLFO DE CÁDIZ",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026ysvzg"
+    },
+    {
+      "event_id": "es2026ystjz",
+      "date": "18/12/2026 17:17:28",
+      "lat": 35.6233,
+      "lon": -3.6094,
+      "depth": 0.0,
+      "magnitude": 1.7,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "ALBORÁN SUR",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026ystjz"
+    },
+    {
+      "event_id": "es2026yssyy",
+      "date": "18/12/2026 17:05:06",
+      "lat": 35.5614,
+      "lon": -3.6707,
+      "depth": 0.0,
+      "magnitude": 2.7,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "ALBORÁN SUR",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026yssyy"
+    },
     {
       "event_id": "es2026ysltz",
       "date": "18/12/2026 13:26:38",
