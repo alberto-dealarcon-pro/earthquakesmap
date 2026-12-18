@@ -1,8 +1,44 @@
 {
-  "updated": "2026-12-18T01:49:18.622864+00:00",
+  "updated": "2026-12-18T07:22:44.744699+00:00",
   "source": "IGN – últimos terremotos",
-  "count": 115,
+  "count": 118,
   "earthquakes": [
+    {
+      "event_id": "es2026yrwrh",
+      "date": "18/12/2026 05:48:55",
+      "lat": 38.156,
+      "lon": -6.6993,
+      "depth": 6.0,
+      "magnitude": 1.6,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "NW HIGUERA LA REAL.BA",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026yrwrh"
+    },
+    {
+      "event_id": "es2026yrujn",
+      "date": "18/12/2026 04:39:16",
+      "lat": 38.4646,
+      "lon": -9.4225,
+      "depth": 11.0,
+      "magnitude": 2.4,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "ATLÁNTICO-PORTUGAL",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026yrujn"
+    },
+    {
+      "event_id": "es2026yrtnv",
+      "date": "18/12/2026 04:13:58",
+      "lat": 37.0652,
+      "lon": -2.4074,
+      "depth": 0.0,
+      "magnitude": 1.8,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "NW TABERNAS.AL",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026yrtnv"
+    },
     {
       "event_id": "es2026yrnxk",
       "date": "18/12/2026 01:23:16",
