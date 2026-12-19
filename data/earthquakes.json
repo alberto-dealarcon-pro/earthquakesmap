@@ -1,8 +1,68 @@
 {
-  "updated": "2026-12-19T06:58:55.266249+00:00",
+  "updated": "2026-12-19T13:03:44.287185+00:00",
   "source": "IGN – últimos terremotos",
-  "count": 112,
+  "count": 117,
   "earthquakes": [
+    {
+      "event_id": "es2026ytzeb",
+      "date": "19/12/2026 09:20:25",
+      "lat": 35.4084,
+      "lon": -4.0644,
+      "depth": 2.0,
+      "magnitude": 2.2,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "ALBORÁN OESTE",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026ytzeb"
+    },
+    {
+      "event_id": "es2026ytzby",
+      "date": "19/12/2026 09:17:56",
+      "lat": 42.6831,
+      "lon": 2.0412,
+      "depth": 11.0,
+      "magnitude": 2.2,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "SW QUILLAN.FRA",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026ytzby"
+    },
+    {
+      "event_id": "es2026ytyxx",
+      "date": "19/12/2026 09:13:14",
+      "lat": 42.6776,
+      "lon": 2.0308,
+      "depth": 5.0,
+      "magnitude": 3.2,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "SW QUILLAN.FRA",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026ytyxx"
+    },
+    {
+      "event_id": "es2026ytvlx",
+      "date": "19/12/2026 07:28:19",
+      "lat": 28.0863,
+      "lon": -15.6951,
+      "depth": 4.0,
+      "magnitude": 1.9,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "SE AGAETE.IGC",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026ytvlx"
+    },
+    {
+      "event_id": "es2026ytvlj",
+      "date": "19/12/2026 07:27:42",
+      "lat": 42.8065,
+      "lon": -7.1835,
+      "depth": 11.0,
+      "magnitude": 2.3,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "SW BECERREÁ.LU",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026ytvlj"
+    },
     {
       "event_id": "es2026ytrkh",
       "date": "19/12/2026 05:25:12",
