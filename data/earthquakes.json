@@ -1,8 +1,44 @@
 {
-  "updated": "2026-12-19T01:40:55.804924+00:00",
+  "updated": "2026-12-19T06:58:55.266249+00:00",
   "source": "IGN – últimos terremotos",
-  "count": 109,
+  "count": 112,
   "earthquakes": [
+    {
+      "event_id": "es2026ytrkh",
+      "date": "19/12/2026 05:25:12",
+      "lat": 38.3746,
+      "lon": 0.9578,
+      "depth": 7.0,
+      "magnitude": 2.3,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "MEDITERRÁNEO-LEVANTE SUR",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026ytrkh"
+    },
+    {
+      "event_id": "es2026ytnxs",
+      "date": "19/12/2026 03:39:38",
+      "lat": 28.1058,
+      "lon": -15.6897,
+      "depth": 6.0,
+      "magnitude": 1.5,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "NE AGAETE.IGC",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026ytnxs"
+    },
+    {
+      "event_id": "es2026ytnmh",
+      "date": "19/12/2026 03:26:19",
+      "lat": 38.7562,
+      "lon": -7.9536,
+      "depth": 4.0,
+      "magnitude": 1.9,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "NE ARRAIOLOS.POR",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026ytnmh"
+    },
     {
       "event_id": "es2026yteon",
       "date": "18/12/2026 22:56:09",
