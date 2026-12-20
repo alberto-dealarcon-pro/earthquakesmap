@@ -1,8 +1,20 @@
 {
-  "updated": "2026-12-20T14:11:06.291258+00:00",
+  "updated": "2026-12-20T18:23:00.662371+00:00",
   "source": "IGN – últimos terremotos",
-  "count": 107,
+  "count": 108,
   "earthquakes": [
+    {
+      "event_id": "es2026ywkqh",
+      "date": "20/12/2026 17:24:02",
+      "lat": 37.09,
+      "lon": -3.5748,
+      "depth": 3.0,
+      "magnitude": 1.9,
+      "mag_type": "mbLg",
+      "intensity": "II-III",
+      "location": "NE DÍLAR.GR",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026ywkqh"
+    },
     {
       "event_id": "es2026yvzyx",
       "date": "20/12/2026 12:00:42",
