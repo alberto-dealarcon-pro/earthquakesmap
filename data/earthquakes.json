@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T18:23:00.662371+00:00",
+  "updated": "2026-12-20T21:49:14.262610+00:00",
   "source": "IGN – últimos terremotos",
   "count": 108,
   "earthquakes": [
@@ -119,7 +119,7 @@
       "depth": 5.0,
       "magnitude": 3.2,
       "mag_type": "mbLg",
-      "intensity": "",
+      "intensity": "II",
       "location": "SW QUILLAN.FRA",
       "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026ytyxx"
     },
