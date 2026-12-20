@@ -1,8 +1,20 @@
 {
-  "updated": "2026-12-19T23:22:44.111908+00:00",
+  "updated": "2026-12-20T02:04:00.909841+00:00",
   "source": "IGN – últimos terremotos",
-  "count": 104,
+  "count": 105,
   "earthquakes": [
+    {
+      "event_id": "es2026yvalt",
+      "date": "19/12/2026 23:07:39",
+      "lat": 38.1544,
+      "lon": -3.2212,
+      "depth": 9.0,
+      "magnitude": 1.7,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "SE NAVAS DE SAN JUAN.J",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026yvalt"
+    },
     {
       "event_id": "es2026yuyhm",
       "date": "19/12/2026 22:02:04",
