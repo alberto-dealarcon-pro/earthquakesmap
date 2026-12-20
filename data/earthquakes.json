@@ -1,8 +1,32 @@
 {
-  "updated": "2026-12-20T07:57:24.809037+00:00",
+  "updated": "2026-12-20T14:11:06.291258+00:00",
   "source": "IGN – últimos terremotos",
-  "count": 105,
+  "count": 107,
   "earthquakes": [
+    {
+      "event_id": "es2026yvzyx",
+      "date": "20/12/2026 12:00:42",
+      "lat": 36.381,
+      "lon": -9.7656,
+      "depth": 40.0,
+      "magnitude": 2.8,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "SW CABO DE SAN VICENTE",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026yvzyx"
+    },
+    {
+      "event_id": "es2026yvtyv",
+      "date": "20/12/2026 08:58:46",
+      "lat": 36.4273,
+      "lon": -3.673,
+      "depth": 31.0,
+      "magnitude": 1.7,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "ALBORÁN NORTE",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026yvtyv"
+    },
     {
       "event_id": "es2026yvalt",
       "date": "19/12/2026 23:07:39",
