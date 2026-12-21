@@ -1,8 +1,20 @@
 {
-  "updated": "2026-12-21T00:46:36.410773+00:00",
+  "updated": "2026-12-21T06:28:12.542052+00:00",
   "source": "IGN – últimos terremotos",
-  "count": 99,
+  "count": 100,
   "earthquakes": [
+    {
+      "event_id": "es2026ywwkp",
+      "date": "20/12/2026 23:21:05",
+      "lat": 28.8101,
+      "lon": -16.2343,
+      "depth": 41.0,
+      "magnitude": 2.4,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "ATLÁNTICO-CANARIAS",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026ywwkp"
+    },
     {
       "event_id": "es2026ywkqh",
       "date": "20/12/2026 17:24:02",
