@@ -1,8 +1,44 @@
 {
-  "updated": "2026-12-21T06:28:12.542052+00:00",
+  "updated": "2026-12-21T16:00:02.193018+00:00",
   "source": "IGN – últimos terremotos",
-  "count": 100,
+  "count": 105,
   "earthquakes": [
+    {
+      "event_id": "es2026yxtjc",
+      "date": "21/12/2026 10:56:23",
+      "lat": 37.8298,
+      "lon": -1.2825,
+      "depth": 7.0,
+      "magnitude": 2.0,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "SE LIBRILLA.MU",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026yxtjc"
+    },
+    {
+      "event_id": "es2026yxtid",
+      "date": "21/12/2026 10:55:18",
+      "lat": 37.1357,
+      "lon": -3.5788,
+      "depth": 10.0,
+      "magnitude": 1.6,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "W CÁJAR.GR",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026yxtid"
+    },
+    {
+      "event_id": "es2026yxoyg",
+      "date": "21/12/2026 08:42:32",
+      "lat": 37.0439,
+      "lon": -2.3416,
+      "depth": 5.0,
+      "magnitude": 1.8,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "E TABERNAS.AL",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026yxoyg"
+    },
     {
       "event_id": "es2026ywwkp",
       "date": "20/12/2026 23:21:05",
@@ -172,18 +208,6 @@
       "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026ytrkh"
     },
     {
-      "event_id": "es2026ytnxs",
-      "date": "19/12/2026 03:39:38",
-      "lat": 28.1058,
-      "lon": -15.6897,
-      "depth": 6.0,
-      "magnitude": 1.5,
-      "mag_type": "mbLg",
-      "intensity": "",
-      "location": "NE AGAETE.IGC",
-      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026ytnxs"
-    },
-    {
       "event_id": "es2026ytnmh",
       "date": "19/12/2026 03:26:19",
       "lat": 38.7562,
@@ -232,6 +256,30 @@
       "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026ysvzg"
     },
     {
+      "event_id": "es2026ysvwg",
+      "date": "18/12/2026 18:32:24",
+      "lat": 37.1696,
+      "lon": -4.3361,
+      "depth": 0.0,
+      "magnitude": 1.7,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "S VILLANUEVA DE TAPIA.MA",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026ysvwg"
+    },
+    {
+      "event_id": "es2026ysuyc",
+      "date": "18/12/2026 18:04:15",
+      "lat": 37.4076,
+      "lon": -2.2979,
+      "depth": 0.0,
+      "magnitude": 1.5,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "N OLULA DEL RÍO.AL",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026ysuyc"
+    },
+    {
       "event_id": "es2026ystjz",
       "date": "18/12/2026 17:17:28",
       "lat": 35.6233,
@@ -256,6 +304,18 @@
       "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026yssyy"
     },
     {
+      "event_id": "es2026ysrwa",
+      "date": "18/12/2026 16:30:55",
+      "lat": 28.0722,
+      "lon": -15.6716,
+      "depth": 0.0,
+      "magnitude": 1.9,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "SE AGAETE.IGC",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026ysrwa"
+    },
+    {
       "event_id": "es2026ysltz",
       "date": "18/12/2026 13:26:38",
       "lat": 38.4265,
@@ -270,9 +330,9 @@
     {
       "event_id": "es2026ysebj",
       "date": "18/12/2026 09:32:47",
-      "lat": 28.1427,
-      "lon": -16.1979,
-      "depth": 10.0,
+      "lat": 28.1551,
+      "lon": -16.1916,
+      "depth": 14.0,
       "magnitude": 2.0,
       "mag_type": "mbLg",
       "intensity": "",
@@ -365,14 +425,14 @@
     },
     {
       "event_id": "es2026yqvbf",
-      "date": "17/12/2026 15:51:52",
-      "lat": 27.9184,
-      "lon": -18.1,
-      "depth": 0.0,
+      "date": "17/12/2026 15:51:51",
+      "lat": 27.736,
+      "lon": -18.1804,
+      "depth": 20.0,
       "magnitude": 2.7,
       "mag_type": "mbLg",
       "intensity": "",
-      "location": "NW FRONTERA.IHI",
+      "location": "W FRONTERA.IHI",
       "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026yqvbf"
     },
     {
@@ -605,11 +665,11 @@
     },
     {
       "event_id": "es2026yocim",
-      "date": "16/12/2026 04:08:30",
-      "lat": 28.073,
-      "lon": -16.1678,
-      "depth": 0.0,
-      "magnitude": 1.6,
+      "date": "16/12/2026 04:08:32",
+      "lat": 28.0691,
+      "lon": -16.1586,
+      "depth": 17.0,
+      "magnitude": 1.8,
       "mag_type": "mbLg",
       "intensity": "",
       "location": "ATLÁNTICO-CANARIAS",
