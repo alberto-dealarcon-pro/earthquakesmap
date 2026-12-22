@@ -1,8 +1,80 @@
 {
-  "updated": "2026-12-22T10:49:48.335969+00:00",
+  "updated": "2026-12-22T17:44:34.869637+00:00",
   "source": "IGN – últimos terremotos",
-  "count": 100,
+  "count": 106,
   "earthquakes": [
+    {
+      "event_id": "es2026zaakf",
+      "date": "22/12/2026 16:45:50",
+      "lat": 37.0586,
+      "lon": -3.9056,
+      "depth": 4.0,
+      "magnitude": 2.5,
+      "mag_type": "mbLg",
+      "intensity": "Sentido",
+      "location": "E CACÍN.GR",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026zaakf"
+    },
+    {
+      "event_id": "es2026zaagx",
+      "date": "22/12/2026 16:41:58",
+      "lat": 37.0602,
+      "lon": -3.9126,
+      "depth": 12.0,
+      "magnitude": 1.8,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "NE CACÍN.GR",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026zaagx"
+    },
+    {
+      "event_id": "es2026yzzyw",
+      "date": "22/12/2026 16:32:36",
+      "lat": 37.0122,
+      "lon": -3.9233,
+      "depth": 3.0,
+      "magnitude": 4.7,
+      "mag_type": "mbLg",
+      "intensity": "IV-V",
+      "location": "S CACÍN.GR",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026yzzyw"
+    },
+    {
+      "event_id": "es2026yzwat",
+      "date": "22/12/2026 14:33:34",
+      "lat": 36.8449,
+      "lon": -3.2387,
+      "depth": 23.0,
+      "magnitude": 1.8,
+      "mag_type": "mbLg",
+      "intensity": "III",
+      "location": "NW ALBONDÓN.GR",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026yzwat"
+    },
+    {
+      "event_id": "es2026yztmy",
+      "date": "22/12/2026 13:16:53",
+      "lat": 28.1744,
+      "lon": -16.2587,
+      "depth": 18.0,
+      "magnitude": 2.2,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "ATLÁNTICO-CANARIAS",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026yztmy"
+    },
+    {
+      "event_id": "es2026yzphd",
+      "date": "22/12/2026 11:08:52",
+      "lat": 37.1057,
+      "lon": -3.614,
+      "depth": 1.0,
+      "magnitude": 1.5,
+      "mag_type": "mbLg",
+      "intensity": "II",
+      "location": "W GÓJAR.GR",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026yzphd"
+    },
     {
       "event_id": "es2026yyxzm",
       "date": "22/12/2026 02:24:42",
