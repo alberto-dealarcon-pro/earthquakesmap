@@ -1,8 +1,56 @@
 {
-  "updated": "2026-12-22T17:44:34.869637+00:00",
+  "updated": "2026-12-22T22:30:05.818479+00:00",
   "source": "IGN – últimos terremotos",
-  "count": 106,
+  "count": 111,
   "earthquakes": [
+    {
+      "event_id": "es2026zakmn",
+      "date": "22/12/2026 21:52:02",
+      "lat": 36.4503,
+      "lon": -9.1451,
+      "depth": 7.0,
+      "magnitude": 2.5,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "SW CABO DE SAN VICENTE",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026zakmn"
+    },
+    {
+      "event_id": "es2026zajwf",
+      "date": "22/12/2026 21:32:41",
+      "lat": 38.3546,
+      "lon": -9.3333,
+      "depth": 7.0,
+      "magnitude": 3.0,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "SW SESIMBRA.POR",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026zajwf"
+    },
+    {
+      "event_id": "es2026zacpk",
+      "date": "22/12/2026 17:52:29",
+      "lat": 37.0519,
+      "lon": -3.9032,
+      "depth": 11.0,
+      "magnitude": 1.6,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "SE CACÍN.GR",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026zacpk"
+    },
+    {
+      "event_id": "es2026zaalh",
+      "date": "22/12/2026 16:47:05",
+      "lat": 37.0468,
+      "lon": -3.9146,
+      "depth": 12.0,
+      "magnitude": 2.1,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "S CACÍN.GR",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026zaalh"
+    },
     {
       "event_id": "es2026zaakf",
       "date": "22/12/2026 16:45:50",
@@ -28,13 +76,25 @@
       "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026zaagx"
     },
     {
+      "event_id": "es2026zaads",
+      "date": "22/12/2026 16:38:16",
+      "lat": 37.0426,
+      "lon": -3.9112,
+      "depth": 23.0,
+      "magnitude": 1.6,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "SE CACÍN.GR",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026zaads"
+    },
+    {
       "event_id": "es2026yzzyw",
       "date": "22/12/2026 16:32:36",
       "lat": 37.0122,
       "lon": -3.9233,
       "depth": 3.0,
-      "magnitude": 4.7,
-      "mag_type": "mbLg",
+      "magnitude": 4.6,
+      "mag_type": "Mw",
       "intensity": "IV-V",
       "location": "S CACÍN.GR",
       "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026yzzyw"
