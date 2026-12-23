@@ -1,8 +1,44 @@
 {
-  "updated": "2026-12-23T16:42:02.588702+00:00",
+  "updated": "2026-12-23T21:36:32.884710+00:00",
   "source": "IGN – últimos terremotos",
-  "count": 105,
+  "count": 108,
   "earthquakes": [
+    {
+      "event_id": "es2026zcdru",
+      "date": "23/12/2026 20:41:35",
+      "lat": 36.5692,
+      "lon": -9.7278,
+      "depth": 16.0,
+      "magnitude": 2.5,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "SW CABO DE SAN VICENTE",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026zcdru"
+    },
+    {
+      "event_id": "es2026zbwwi",
+      "date": "23/12/2026 17:14:42",
+      "lat": 42.2776,
+      "lon": -7.9213,
+      "depth": 17.0,
+      "magnitude": 1.8,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "SW BARBADÁS.OU",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026zbwwi"
+    },
+    {
+      "event_id": "es2026zbwvv",
+      "date": "23/12/2026 17:14:05",
+      "lat": 43.0468,
+      "lon": -0.2197,
+      "depth": 0.0,
+      "magnitude": 2.2,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "S NAY.FRA",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026zbwvv"
+    },
     {
       "event_id": "es2026zbpoi",
       "date": "23/12/2026 13:33:13",
