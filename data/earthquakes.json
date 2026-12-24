@@ -1,8 +1,44 @@
 {
-  "updated": "2026-12-24T08:06:46.798344+00:00",
+  "updated": "2026-12-24T15:39:11.733798+00:00",
   "source": "IGN – últimos terremotos",
-  "count": 103,
+  "count": 106,
   "earthquakes": [
+    {
+      "event_id": "es2026zdmop",
+      "date": "24/12/2026 14:18:37",
+      "lat": 27.8869,
+      "lon": -18.1049,
+      "depth": 7.0,
+      "magnitude": 2.3,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "NW FRONTERA.IHI",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026zdmop"
+    },
+    {
+      "event_id": "es2026zdfua",
+      "date": "24/12/2026 10:52:46",
+      "lat": 35.5827,
+      "lon": -3.6347,
+      "depth": 0.0,
+      "magnitude": 2.0,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "ALBORÁN SUR",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026zdfua"
+    },
+    {
+      "event_id": "es2026zdbfs",
+      "date": "24/12/2026 08:34:51",
+      "lat": 27.9621,
+      "lon": -16.2289,
+      "depth": 0.0,
+      "magnitude": 2.1,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "ATLÁNTICO-CANARIAS",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026zdbfs"
+    },
     {
       "event_id": "es2026zcwwe",
       "date": "24/12/2026 06:22:31",
