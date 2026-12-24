@@ -1,8 +1,32 @@
 {
-  "updated": "2026-12-24T01:53:10.801479+00:00",
+  "updated": "2026-12-24T08:06:46.798344+00:00",
   "source": "IGN – últimos terremotos",
-  "count": 101,
+  "count": 103,
   "earthquakes": [
+    {
+      "event_id": "es2026zcwwe",
+      "date": "24/12/2026 06:22:31",
+      "lat": 42.9854,
+      "lon": 0.0238,
+      "depth": 1.0,
+      "magnitude": 1.7,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "NW BAREGES.FRA",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026zcwwe"
+    },
+    {
+      "event_id": "es2026zcvfa",
+      "date": "24/12/2026 05:32:13",
+      "lat": 28.1425,
+      "lon": -16.1976,
+      "depth": 30.0,
+      "magnitude": 2.1,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "ATLÁNTICO-CANARIAS",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026zcvfa"
+    },
     {
       "event_id": "es2026zcksk",
       "date": "24/12/2026 00:14:25",
