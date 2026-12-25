@@ -1,8 +1,56 @@
 {
-  "updated": "2026-12-25T15:05:09.547460+00:00",
+  "updated": "2026-12-25T20:30:17.474823+00:00",
   "source": "IGN – últimos terremotos",
-  "count": 123,
+  "count": 127,
   "earthquakes": [
+    {
+      "event_id": "es2026zfsaf",
+      "date": "25/12/2026 19:19:39",
+      "lat": 41.9499,
+      "lon": 3.0755,
+      "depth": 0.0,
+      "magnitude": 2.1,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "SE FORALLAC.GI",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026zfsaf"
+    },
+    {
+      "event_id": "es2026zfltx",
+      "date": "25/12/2026 16:10:26",
+      "lat": 36.7418,
+      "lon": -7.0474,
+      "depth": 19.0,
+      "magnitude": 1.5,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "GOLFO DE CÁDIZ",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026zfltx"
+    },
+    {
+      "event_id": "es2026zfjyb",
+      "date": "25/12/2026 15:14:41",
+      "lat": 42.8635,
+      "lon": -0.5632,
+      "depth": 0.0,
+      "magnitude": 1.6,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "SW LARUNS.FRA",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026zfjyb"
+    },
+    {
+      "event_id": "es2026zfizc",
+      "date": "25/12/2026 14:45:35",
+      "lat": 36.9366,
+      "lon": -8.5117,
+      "depth": 27.0,
+      "magnitude": 1.8,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "GOLFO DE CÁDIZ",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026zfizc"
+    },
     {
       "event_id": "es2026zfghu",
       "date": "25/12/2026 13:24:48",
