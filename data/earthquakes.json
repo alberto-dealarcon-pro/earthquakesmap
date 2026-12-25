@@ -1,8 +1,56 @@
 {
-  "updated": "2026-12-25T07:30:04.896968+00:00",
+  "updated": "2026-12-25T15:05:09.547460+00:00",
   "source": "IGN – últimos terremotos",
-  "count": 119,
+  "count": 123,
   "earthquakes": [
+    {
+      "event_id": "es2026zfghu",
+      "date": "25/12/2026 13:24:48",
+      "lat": 42.6402,
+      "lon": 0.6999,
+      "depth": 0.0,
+      "magnitude": 1.9,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "E BENASQUE.HU",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026zfghu"
+    },
+    {
+      "event_id": "es2026zffpn",
+      "date": "25/12/2026 13:03:31",
+      "lat": 37.047,
+      "lon": -3.6825,
+      "depth": 0.0,
+      "magnitude": 2.0,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "NW PADUL.GR",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026zffpn"
+    },
+    {
+      "event_id": "es2026zewhp",
+      "date": "25/12/2026 08:21:30",
+      "lat": 42.4668,
+      "lon": -6.6372,
+      "depth": 5.0,
+      "magnitude": 2.1,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "SE PRIARANZA DEL BIERZO.LE",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026zewhp"
+    },
+    {
+      "event_id": "es2026zewaw",
+      "date": "25/12/2026 08:15:57",
+      "lat": 29.1196,
+      "lon": -16.3417,
+      "depth": 30.0,
+      "magnitude": 2.7,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "ATLÁNTICO-CANARIAS",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026zewaw"
+    },
     {
       "event_id": "es2026zerqe",
       "date": "25/12/2026 05:59:58",
