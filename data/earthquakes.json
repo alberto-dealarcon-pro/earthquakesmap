@@ -1,8 +1,44 @@
 {
-  "updated": "2026-12-26T06:31:40.573083+00:00",
+  "updated": "2026-12-26T13:38:58.427228+00:00",
   "source": "IGN – últimos terremotos",
-  "count": 129,
+  "count": 132,
   "earthquakes": [
+    {
+      "event_id": "es2026zgyck",
+      "date": "26/12/2026 11:32:17",
+      "lat": 37.1218,
+      "lon": -3.5805,
+      "depth": 6.0,
+      "magnitude": 2.1,
+      "mag_type": "mbLg",
+      "intensity": "III",
+      "location": "E LA ZUBIA.GR",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026zgyck"
+    },
+    {
+      "event_id": "es2026zgrmb",
+      "date": "26/12/2026 08:11:08",
+      "lat": 36.0385,
+      "lon": -4.0553,
+      "depth": 16.0,
+      "magnitude": 1.7,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "ALBORÁN OESTE",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026zgrmb"
+    },
+    {
+      "event_id": "es2026zgoko",
+      "date": "26/12/2026 06:38:29",
+      "lat": 40.386,
+      "lon": -3.1266,
+      "depth": 0.0,
+      "magnitude": 1.7,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "NW FUENTENOVILLA.GU",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026zgoko"
+    },
     {
       "event_id": "es2026zgjlj",
       "date": "26/12/2026 04:07:52",
