@@ -1,8 +1,44 @@
 {
-  "updated": "2026-12-26T13:38:58.427228+00:00",
+  "updated": "2026-12-26T18:23:49.963398+00:00",
   "source": "IGN – últimos terremotos",
-  "count": 132,
+  "count": 135,
   "earthquakes": [
+    {
+      "event_id": "es2026zhfns",
+      "date": "26/12/2026 15:17:23",
+      "lat": 43.0972,
+      "lon": -1.1562,
+      "depth": 0.0,
+      "magnitude": 1.6,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "SE ST JEAN PIED DE PORT.FRA",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026zhfns"
+    },
+    {
+      "event_id": "es2026zhecy",
+      "date": "26/12/2026 14:34:32",
+      "lat": 42.3052,
+      "lon": -7.9174,
+      "depth": 17.0,
+      "magnitude": 2.1,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "W BARBADÁS.OU",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026zhecy"
+    },
+    {
+      "event_id": "es2026zhbli",
+      "date": "26/12/2026 13:13:20",
+      "lat": 35.3437,
+      "lon": -3.6635,
+      "depth": 15.0,
+      "magnitude": 2.4,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "NW ANOUAL.MAC",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026zhbli"
+    },
     {
       "event_id": "es2026zgyck",
       "date": "26/12/2026 11:32:17",
