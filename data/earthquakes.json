@@ -1,8 +1,80 @@
 {
-  "updated": "2026-12-26T00:29:11.420664+00:00",
+  "updated": "2026-12-26T06:31:40.573083+00:00",
   "source": "IGN – últimos terremotos",
-  "count": 123,
+  "count": 129,
   "earthquakes": [
+    {
+      "event_id": "es2026zgjlj",
+      "date": "26/12/2026 04:07:52",
+      "lat": 39.137,
+      "lon": -9.0921,
+      "depth": 7.0,
+      "magnitude": 2.1,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "NW ALENQUER.POR",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026zgjlj"
+    },
+    {
+      "event_id": "es2026zgjaz",
+      "date": "26/12/2026 03:55:48",
+      "lat": 41.6719,
+      "lon": 3.2859,
+      "depth": 10.0,
+      "magnitude": 1.7,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "COSTERO CATALANA",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026zgjaz"
+    },
+    {
+      "event_id": "es2026zgeop",
+      "date": "26/12/2026 01:40:07",
+      "lat": 36.6617,
+      "lon": -2.7502,
+      "depth": 0.0,
+      "magnitude": 1.8,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "SW LA MOJONERA.AL",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026zgeop"
+    },
+    {
+      "event_id": "es2026zgeol",
+      "date": "26/12/2026 01:39:55",
+      "lat": 40.0233,
+      "lon": -7.3161,
+      "depth": 0.0,
+      "magnitude": 1.7,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "NE ALCAINS.POR",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026zgeol"
+    },
+    {
+      "event_id": "es2026zgcpk",
+      "date": "26/12/2026 00:40:26",
+      "lat": 38.5237,
+      "lon": -0.8009,
+      "depth": 15.0,
+      "magnitude": 1.7,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "SE SAX.A",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026zgcpk"
+    },
+    {
+      "event_id": "es2026zgcdr",
+      "date": "26/12/2026 00:26:45",
+      "lat": 38.2349,
+      "lon": -2.3423,
+      "depth": 0.0,
+      "magnitude": 2.0,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "NW NERPIO.AB",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026zgcdr"
+    },
     {
       "event_id": "es2026zgaja",
       "date": "25/12/2026 23:32:24",
