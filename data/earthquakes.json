@@ -1,8 +1,20 @@
 {
-  "updated": "2026-12-25T20:30:17.474823+00:00",
+  "updated": "2026-12-26T00:29:11.420664+00:00",
   "source": "IGN – últimos terremotos",
-  "count": 127,
+  "count": 123,
   "earthquakes": [
+    {
+      "event_id": "es2026zgaja",
+      "date": "25/12/2026 23:32:24",
+      "lat": 37.1304,
+      "lon": -4.0112,
+      "depth": 7.0,
+      "magnitude": 1.9,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "SE SALAR.GR",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026zgaja"
+    },
     {
       "event_id": "es2026zfsaf",
       "date": "25/12/2026 19:19:39",
@@ -1466,66 +1478,6 @@
       "intensity": "",
       "location": "SW FUNDAO.POR",
       "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026ynyfx"
-    },
-    {
-      "event_id": "es2026ynsxf",
-      "date": "15/12/2026 23:22:37",
-      "lat": 39.1603,
-      "lon": -9.0637,
-      "depth": 0.0,
-      "magnitude": 2.8,
-      "mag_type": "mbLg",
-      "intensity": "",
-      "location": "SW CERCAL.POR",
-      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026ynsxf"
-    },
-    {
-      "event_id": "es2026ynrwi",
-      "date": "15/12/2026 22:51:17",
-      "lat": 36.5612,
-      "lon": -2.8643,
-      "depth": 0.0,
-      "magnitude": 1.6,
-      "mag_type": "mbLg",
-      "intensity": "",
-      "location": "ALBORÁN NORTE",
-      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026ynrwi"
-    },
-    {
-      "event_id": "es2026ynqms",
-      "date": "15/12/2026 22:09:47",
-      "lat": 36.66,
-      "lon": -8.3277,
-      "depth": 17.0,
-      "magnitude": 2.8,
-      "mag_type": "mbLg",
-      "intensity": "",
-      "location": "GOLFO DE CÁDIZ",
-      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026ynqms"
-    },
-    {
-      "event_id": "es2026ymuzb",
-      "date": "15/12/2026 11:17:26",
-      "lat": 36.7721,
-      "lon": -11.4142,
-      "depth": 0.0,
-      "magnitude": 3.0,
-      "mag_type": "M(mb)",
-      "intensity": "",
-      "location": "SW CABO DE SAN VICENTE",
-      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026ymuzb"
-    },
-    {
-      "event_id": "es2026ymkzp",
-      "date": "15/12/2026 06:14:58",
-      "lat": 35.8837,
-      "lon": -8.5516,
-      "depth": 20.0,
-      "magnitude": 2.1,
-      "mag_type": "mbLg",
-      "intensity": "",
-      "location": "GOLFO DE CÁDIZ",
-      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026ymkzp"
     }
   ]
 }
