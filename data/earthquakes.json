@@ -1,8 +1,32 @@
 {
-  "updated": "2026-12-27T19:14:33.747826+00:00",
+  "updated": "2026-12-27T22:56:06.833625+00:00",
   "source": "IGN – últimos terremotos",
-  "count": 143,
+  "count": 145,
   "earthquakes": [
+    {
+      "event_id": "es2026zjnbk",
+      "date": "27/12/2026 21:21:27",
+      "lat": 37.9812,
+      "lon": -8.8819,
+      "depth": 4.0,
+      "magnitude": 2.1,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "NW SINES.POR",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026zjnbk"
+    },
+    {
+      "event_id": "es2026zjkvk",
+      "date": "27/12/2026 20:13:51",
+      "lat": 35.6368,
+      "lon": -3.574,
+      "depth": 18.0,
+      "magnitude": 1.9,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "ALBORÁN SUR",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026zjkvk"
+    },
     {
       "event_id": "es2026zixld",
       "date": "27/12/2026 13:27:53",
