@@ -1,8 +1,68 @@
 {
-  "updated": "2026-12-28T10:25:29.717905+00:00",
+  "updated": "2026-12-28T20:59:08.263093+00:00",
   "source": "IGN – últimos terremotos",
-  "count": 149,
+  "count": 154,
   "earthquakes": [
+    {
+      "event_id": "es2026zldrl",
+      "date": "28/12/2026 18:53:04",
+      "lat": 37.606,
+      "lon": -2.3392,
+      "depth": 15.0,
+      "magnitude": 1.6,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "W CHIRIVEL.AL",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026zldrl"
+    },
+    {
+      "event_id": "es2026zkzow",
+      "date": "28/12/2026 16:48:51",
+      "lat": 36.4442,
+      "lon": -4.483,
+      "depth": 54.0,
+      "magnitude": 3.1,
+      "mag_type": "mb",
+      "intensity": "",
+      "location": "ALBORÁN OESTE",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026zkzow"
+    },
+    {
+      "event_id": "es2026zkucu",
+      "date": "28/12/2026 14:03:14",
+      "lat": 37.7196,
+      "lon": -9.2938,
+      "depth": 35.0,
+      "magnitude": 1.9,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "ATLÁNTICO-PORTUGAL",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026zkucu"
+    },
+    {
+      "event_id": "es2026zkrat",
+      "date": "28/12/2026 12:29:56",
+      "lat": 27.5729,
+      "lon": -15.8474,
+      "depth": 0.0,
+      "magnitude": 1.9,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "ATLÁNTICO-CANARIAS",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026zkrat"
+    },
+    {
+      "event_id": "es2026zkqyd",
+      "date": "28/12/2026 12:26:53",
+      "lat": 37.267,
+      "lon": -3.8875,
+      "depth": 12.0,
+      "magnitude": 1.9,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "SW ÍLLORA.GR",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026zkqyd"
+    },
     {
       "event_id": "es2026zkcer",
       "date": "28/12/2026 05:00:10",
@@ -167,7 +227,7 @@
       "depth": 12.0,
       "magnitude": 1.6,
       "mag_type": "mbLg",
-      "intensity": "I-II",
+      "intensity": "II",
       "location": "SE LA ZUBIA.GR",
       "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026ziukg"
     },
