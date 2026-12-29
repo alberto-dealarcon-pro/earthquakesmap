@@ -1,8 +1,68 @@
 {
-  "updated": "2026-12-29T03:34:34.563843+00:00",
+  "updated": "2026-12-29T11:35:23.955391+00:00",
   "source": "IGN – últimos terremotos",
-  "count": 144,
+  "count": 149,
   "earthquakes": [
+    {
+      "event_id": "es2026zmisy",
+      "date": "29/12/2026 10:34:20",
+      "lat": 36.5502,
+      "lon": -2.334,
+      "depth": 13.0,
+      "magnitude": 2.0,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "ALBORÁN NORTE",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026zmisy"
+    },
+    {
+      "event_id": "es2026zmhif",
+      "date": "29/12/2026 09:51:31",
+      "lat": 28.0078,
+      "lon": -16.1825,
+      "depth": 6.0,
+      "magnitude": 1.7,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "ATLÁNTICO-CANARIAS",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026zmhif"
+    },
+    {
+      "event_id": "es2026zmags",
+      "date": "29/12/2026 06:17:37",
+      "lat": 36.7446,
+      "lon": -7.4838,
+      "depth": 16.0,
+      "magnitude": 1.5,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "GOLFO DE CÁDIZ",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026zmags"
+    },
+    {
+      "event_id": "es2026zlvjw",
+      "date": "29/12/2026 03:49:47",
+      "lat": 37.141,
+      "lon": -4.4839,
+      "depth": 0.0,
+      "magnitude": 1.5,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "SW VILLANUEVA DE ALGAIDAS.MA",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026zlvjw"
+    },
+    {
+      "event_id": "es2026zluum",
+      "date": "29/12/2026 03:31:50",
+      "lat": 36.3088,
+      "lon": -2.0268,
+      "depth": 24.0,
+      "magnitude": 1.6,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "ALBORÁN NORTE",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026zluum"
+    },
     {
       "event_id": "es2026zlugs",
       "date": "29/12/2026 03:15:48",
@@ -66,13 +126,13 @@
     {
       "event_id": "es2026zkzow",
       "date": "28/12/2026 16:48:51",
-      "lat": 36.4442,
-      "lon": -4.483,
-      "depth": 54.0,
-      "magnitude": 3.1,
+      "lat": 36.5014,
+      "lon": -4.5218,
+      "depth": 61.0,
+      "magnitude": 2.8,
       "mag_type": "mb",
       "intensity": "",
-      "location": "ALBORÁN OESTE",
+      "location": "SE FUENGIROLA.MA",
       "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026zkzow"
     },
     {
