@@ -1,8 +1,32 @@
 {
-  "updated": "2026-12-29T11:35:23.955391+00:00",
+  "updated": "2026-12-29T19:04:37.449722+00:00",
   "source": "IGN – últimos terremotos",
-  "count": 149,
+  "count": 151,
   "earthquakes": [
+    {
+      "event_id": "es2026zmvsm",
+      "date": "29/12/2026 17:07:49",
+      "lat": 41.5862,
+      "lon": -8.6496,
+      "depth": 4.0,
+      "magnitude": 1.6,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "NW BARCELOS.POR",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026zmvsm"
+    },
+    {
+      "event_id": "es2026zmuby",
+      "date": "29/12/2026 16:18:13",
+      "lat": 40.9135,
+      "lon": 1.042,
+      "depth": 4.0,
+      "magnitude": 1.6,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "COSTERO CATALANA",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026zmuby"
+    },
     {
       "event_id": "es2026zmisy",
       "date": "29/12/2026 10:34:20",
