@@ -1,8 +1,44 @@
 {
-  "updated": "2026-12-30T15:00:11.212860+00:00",
+  "updated": "2026-12-30T21:12:39.559329+00:00",
   "source": "IGN – últimos terremotos",
-  "count": 149,
+  "count": 152,
   "earthquakes": [
+    {
+      "event_id": "es2026zorqj",
+      "date": "30/12/2026 17:20:06",
+      "lat": 28.066,
+      "lon": -16.1833,
+      "depth": 20.0,
+      "magnitude": 1.6,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "ATLÁNTICO-CANARIAS",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026zorqj"
+    },
+    {
+      "event_id": "es2026zoqsc",
+      "date": "30/12/2026 16:51:47",
+      "lat": 42.7787,
+      "lon": -1.0269,
+      "depth": 0.0,
+      "magnitude": 1.5,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "SW VIDÁNGOZ/BIDANKOZE.NA",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026zoqsc"
+    },
+    {
+      "event_id": "es2026zoqrl",
+      "date": "30/12/2026 16:51:02",
+      "lat": 37.1514,
+      "lon": -3.6108,
+      "depth": 7.0,
+      "magnitude": 1.5,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "NE ARMILLA.GR",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026zoqrl"
+    },
     {
       "event_id": "es2026zoiyr",
       "date": "30/12/2026 12:57:02",
