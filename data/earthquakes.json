@@ -1,19 +1,43 @@
 {
-  "updated": "2026-12-30T07:03:54.273058+00:00",
+  "updated": "2026-12-30T15:00:11.212860+00:00",
   "source": "IGN – últimos terremotos",
-  "count": 147,
+  "count": 149,
   "earthquakes": [
     {
-      "event_id": "es2026zntxz",
-      "date": "30/12/2026 05:21:35",
-      "lat": 28.3589,
-      "lon": -17.2667,
-      "depth": 56.0,
-      "magnitude": 1.9,
-      "mag_type": "mb",
+      "event_id": "es2026zoiyr",
+      "date": "30/12/2026 12:57:02",
+      "lat": 27.881,
+      "lon": -18.2645,
+      "depth": 23.0,
+      "magnitude": 2.6,
+      "mag_type": "mbLg",
       "intensity": "",
-      "location": "ATLÁNTICO-CANARIAS",
-      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026zntxz"
+      "location": "NW FRONTERA.IHI",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026zoiyr"
+    },
+    {
+      "event_id": "es2026zogss",
+      "date": "30/12/2026 11:49:26",
+      "lat": 36.8818,
+      "lon": -4.9933,
+      "depth": 30.0,
+      "magnitude": 1.6,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "SW SERRATO.MA",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026zogss"
+    },
+    {
+      "event_id": "es2026zogno",
+      "date": "30/12/2026 11:43:27",
+      "lat": 36.2517,
+      "lon": -11.1682,
+      "depth": 5.0,
+      "magnitude": 2.5,
+      "mag_type": "M(mb)",
+      "intensity": "",
+      "location": "SW CABO DE SAN VICENTE",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026zogno"
     },
     {
       "event_id": "es2026znrzd",
