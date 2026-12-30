@@ -1,8 +1,80 @@
 {
-  "updated": "2026-12-30T00:28:20.421919+00:00",
+  "updated": "2026-12-30T07:03:54.273058+00:00",
   "source": "IGN – últimos terremotos",
-  "count": 141,
+  "count": 147,
   "earthquakes": [
+    {
+      "event_id": "es2026zntxz",
+      "date": "30/12/2026 05:21:35",
+      "lat": 28.3589,
+      "lon": -17.2667,
+      "depth": 56.0,
+      "magnitude": 1.9,
+      "mag_type": "mb",
+      "intensity": "",
+      "location": "ATLÁNTICO-CANARIAS",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026zntxz"
+    },
+    {
+      "event_id": "es2026znrzd",
+      "date": "30/12/2026 04:22:19",
+      "lat": 42.6113,
+      "lon": -9.089,
+      "depth": 9.0,
+      "magnitude": 1.8,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "NW RIBEIRA.C",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026znrzd"
+    },
+    {
+      "event_id": "es2026znpbw",
+      "date": "30/12/2026 02:54:36",
+      "lat": 27.9718,
+      "lon": -16.1861,
+      "depth": 0.0,
+      "magnitude": 1.6,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "ATLÁNTICO-CANARIAS",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026znpbw"
+    },
+    {
+      "event_id": "es2026znocx",
+      "date": "30/12/2026 02:25:29",
+      "lat": 37.8066,
+      "lon": -4.0537,
+      "depth": 0.0,
+      "magnitude": 1.6,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "SW VILLARDOMPARDO.J",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026znocx"
+    },
+    {
+      "event_id": "es2026znlib",
+      "date": "30/12/2026 01:00:40",
+      "lat": 28.0072,
+      "lon": -16.1597,
+      "depth": 10.0,
+      "magnitude": 2.2,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "ATLÁNTICO-CANARIAS",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026znlib"
+    },
+    {
+      "event_id": "es2026znjvm",
+      "date": "30/12/2026 00:15:36",
+      "lat": 28.1066,
+      "lon": -16.2222,
+      "depth": 20.0,
+      "magnitude": 1.9,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "ATLÁNTICO-CANARIAS",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026znjvm"
+    },
     {
       "event_id": "es2026zmyug",
       "date": "29/12/2026 18:40:47",
