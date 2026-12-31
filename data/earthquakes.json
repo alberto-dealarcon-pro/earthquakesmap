@@ -1,8 +1,44 @@
 {
-  "updated": "2026-12-31T08:37:54.527144+00:00",
+  "updated": "2026-12-31T16:45:03.880577+00:00",
   "source": "IGN – últimos terremotos",
-  "count": 157,
+  "count": 160,
   "earthquakes": [
+    {
+      "event_id": "es2026zqjrr",
+      "date": "31/12/2026 15:35:08",
+      "lat": 43.1248,
+      "lon": -1.4085,
+      "depth": 12.0,
+      "magnitude": 1.7,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "SW ST ETIENNE DE BAIGORRY.FRA",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026zqjrr"
+    },
+    {
+      "event_id": "es2026zpyzt",
+      "date": "31/12/2026 10:12:52",
+      "lat": 37.103,
+      "lon": -3.5662,
+      "depth": 8.0,
+      "magnitude": 1.5,
+      "mag_type": "mbLg",
+      "intensity": "I-II",
+      "location": "SE LA ZUBIA.GR",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026zpyzt"
+    },
+    {
+      "event_id": "es2026zpwii",
+      "date": "31/12/2026 08:50:30",
+      "lat": 36.86,
+      "lon": -10.4111,
+      "depth": 30.0,
+      "magnitude": 3.4,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "SW CABO DE SAN VICENTE",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026zpwii"
+    },
     {
       "event_id": "es2026zpsni",
       "date": "31/12/2026 06:54:52",
