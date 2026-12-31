@@ -1,8 +1,56 @@
 {
-  "updated": "2026-12-31T16:45:03.880577+00:00",
+  "updated": "2026-12-31T22:18:11.566736+00:00",
   "source": "IGN – últimos terremotos",
-  "count": 160,
+  "count": 164,
   "earthquakes": [
+    {
+      "event_id": "es2026zqvpz",
+      "date": "31/12/2026 21:36:52",
+      "lat": 37.0946,
+      "lon": -4.7715,
+      "depth": 10.0,
+      "magnitude": 1.6,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "SW FUENTE DE PIEDRA.MA",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026zqvpz"
+    },
+    {
+      "event_id": "es2026zqqon",
+      "date": "31/12/2026 19:03:35",
+      "lat": 39.1666,
+      "lon": 0.006,
+      "depth": 7.0,
+      "magnitude": 2.2,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "GOLFO DE VALENCIA",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026zqqon"
+    },
+    {
+      "event_id": "es2026zqoww",
+      "date": "31/12/2026 18:12:43",
+      "lat": 35.5916,
+      "lon": -3.532,
+      "depth": 16.0,
+      "magnitude": 2.0,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "ALBORÁN SUR",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026zqoww"
+    },
+    {
+      "event_id": "es2026zqlzd",
+      "date": "31/12/2026 16:45:12",
+      "lat": 37.0474,
+      "lon": -3.9173,
+      "depth": 7.0,
+      "magnitude": 1.7,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "S CACÍN.GR",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026zqlzd"
+    },
     {
       "event_id": "es2026zqjrr",
       "date": "31/12/2026 15:35:08",
