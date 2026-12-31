@@ -1,8 +1,80 @@
 {
-  "updated": "2026-12-31T01:43:49.175710+00:00",
+  "updated": "2026-12-31T08:37:54.527144+00:00",
   "source": "IGN – últimos terremotos",
-  "count": 151,
+  "count": 157,
   "earthquakes": [
+    {
+      "event_id": "es2026zpsni",
+      "date": "31/12/2026 06:54:52",
+      "lat": 36.6127,
+      "lon": -11.3418,
+      "depth": 34.0,
+      "magnitude": 3.6,
+      "mag_type": "M(mb)",
+      "intensity": "",
+      "location": "SW CABO DE SAN VICENTE",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026zpsni"
+    },
+    {
+      "event_id": "es2026zpouv",
+      "date": "31/12/2026 05:02:21",
+      "lat": 36.2128,
+      "lon": -4.5981,
+      "depth": 40.0,
+      "magnitude": 2.3,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "ALBORÁN OESTE",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026zpouv"
+    },
+    {
+      "event_id": "es2026zpmwf",
+      "date": "31/12/2026 04:03:21",
+      "lat": 36.6253,
+      "lon": -2.9145,
+      "depth": 23.0,
+      "magnitude": 1.7,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "ALBORÁN NORTE",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026zpmwf"
+    },
+    {
+      "event_id": "es2026zplue",
+      "date": "31/12/2026 03:30:41",
+      "lat": 37.3206,
+      "lon": -8.5618,
+      "depth": 14.0,
+      "magnitude": 1.7,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "W MONCHIQUE.POR",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026zplue"
+    },
+    {
+      "event_id": "es2026zpkvb",
+      "date": "31/12/2026 03:01:23",
+      "lat": 37.6768,
+      "lon": -9.6227,
+      "depth": 1.0,
+      "magnitude": 1.8,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "ATLÁNTICO-PORTUGAL",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026zpkvb"
+    },
+    {
+      "event_id": "es2026zpifv",
+      "date": "31/12/2026 01:43:02",
+      "lat": 43.0398,
+      "lon": -0.1803,
+      "depth": 7.0,
+      "magnitude": 1.6,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "SW LOURDES.FRA",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2026zpifv"
+    },
     {
       "event_id": "es2026zpdlk",
       "date": "30/12/2026 23:17:59",
