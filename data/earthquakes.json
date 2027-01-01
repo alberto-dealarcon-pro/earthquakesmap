@@ -1,8 +1,56 @@
 {
-  "updated": "2027-01-01T10:37:06.910822+00:00",
+  "updated": "2027-01-01T18:30:49.045671+00:00",
   "source": "IGN – últimos terremotos",
-  "count": 164,
+  "count": 168,
   "earthquakes": [
+    {
+      "event_id": "es2027abhsr",
+      "date": "01/01/2027 17:01:55",
+      "lat": 37.6117,
+      "lon": -17.0291,
+      "depth": 2.0,
+      "magnitude": 3.5,
+      "mag_type": "M(mb)",
+      "intensity": "",
+      "location": "AZORES-CABO DE SAN VICENTE",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2027abhsr"
+    },
+    {
+      "event_id": "es2027abfgg",
+      "date": "01/01/2027 15:46:48",
+      "lat": 42.976,
+      "lon": 0.2637,
+      "depth": 0.0,
+      "magnitude": 2.4,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "NE LA MONGIE.FRA",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2027abfgg"
+    },
+    {
+      "event_id": "es2027aawne",
+      "date": "01/01/2027 11:22:06",
+      "lat": 43.1083,
+      "lon": -1.3988,
+      "depth": 0.0,
+      "magnitude": 1.7,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "SW ST ETIENNE DE BAIGORRY.FRA",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2027aawne"
+    },
+    {
+      "event_id": "es2027aavgl",
+      "date": "01/01/2027 10:44:57",
+      "lat": 37.2036,
+      "lon": -3.6636,
+      "depth": 11.0,
+      "magnitude": 1.9,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "W MARACENA.GR",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2027aavgl"
+    },
     {
       "event_id": "es2027aariv",
       "date": "01/01/2027 08:45:31",
