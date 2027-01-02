@@ -1,8 +1,20 @@
 {
-  "updated": "2027-01-02T00:01:33.599489+00:00",
+  "updated": "2027-01-02T05:52:44.946202+00:00",
   "source": "IGN – últimos terremotos",
-  "count": 158,
+  "count": 159,
   "earthquakes": [
+    {
+      "event_id": "es2027acapu",
+      "date": "02/01/2027 02:34:27",
+      "lat": 35.9661,
+      "lon": -9.9813,
+      "depth": 10.0,
+      "magnitude": 3.1,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "SW CABO DE SAN VICENTE",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2027acapu"
+    },
     {
       "event_id": "es2027abocj",
       "date": "01/01/2027 20:15:03",
