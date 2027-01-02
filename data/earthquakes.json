@@ -1,8 +1,32 @@
 {
-  "updated": "2027-01-02T05:52:44.946202+00:00",
+  "updated": "2027-01-02T12:50:44.638965+00:00",
   "source": "IGN – últimos terremotos",
-  "count": 159,
+  "count": 161,
   "earthquakes": [
+    {
+      "event_id": "es2027acqwa",
+      "date": "02/01/2027 10:46:34",
+      "lat": 37.0592,
+      "lon": -5.5564,
+      "depth": 0.0,
+      "magnitude": 2.0,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "N MONTELLANO.SE",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2027acqwa"
+    },
+    {
+      "event_id": "es2027acfyt",
+      "date": "02/01/2027 05:16:22",
+      "lat": 34.9963,
+      "lon": -4.29,
+      "depth": 1.0,
+      "magnitude": 2.4,
+      "mag_type": "mbLg",
+      "intensity": "",
+      "location": "N TARGUIST.MAC",
+      "link": "https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/getDetails?evid=es2027acfyt"
+    },
     {
       "event_id": "es2027acapu",
       "date": "02/01/2027 02:34:27",
